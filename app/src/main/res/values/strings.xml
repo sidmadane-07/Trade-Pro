@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">TradePro</string>
+    <string name="app_tagline">Professional Market Analysis Platform</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_chart">Chart</string>
+    <string name="nav_markets">Markets</string>
+    <string name="nav_watchlist">Watchlist</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Auth & Onboarding -->
+    <string name="auth_sign_in_google">Sign in with Google</string>
+    <string name="auth_subtitle">Cloud-synced watchlists, chart drawings, alerts, and paper trading across your devices.</string>
+    <string name="auth_sign_out">Sign Out</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Launch Terminal</string>
+
+    <!-- Chart & Indicators -->
+    <string name="chart_indicators">Indicators</string>
+    <string name="chart_drawings">Drawings</string>
+    <string name="chart_analysis">Analysis</string>
+    <string name="chart_trade">Trade</string>
+    <string name="chart_reset">Reset View</string>
+    <string name="chart_auto_fit">Auto-Fit</string>
+    <string name="chart_fullscreen">Fullscreen</string>
+    <string name="analysis_disclaimer">Technical analysis summaries are computed strictly from historical indicator formulas and do not constitute financial advice or guaranteed predictions.</string>
+
+    <!-- Alerts & Paper Trading -->
+    <string name="alerts_title">Price &amp; Indicator Alerts</string>
+    <string name="alerts_create">New Alert</string>
+    <string name="paper_trading_title">Paper Trading Simulator</string>
+    <string name="paper_disclaimer">Virtual simulator only. No real funds or live broker orders are executed.</string>
+
+    <!-- Common -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_retry">Retry</string>
+    <string name="search_symbols_hint">Search symbols, Forex, Crypto, Stocks…</string>
+</resources>

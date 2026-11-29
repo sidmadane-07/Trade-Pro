@@ -1,0 +1,6 @@
+{
+  "name": "TradePro",
+  "description": "Professional financial market analysis platform with interactive candlestick charts, technical indicators, drawing tools, multi-market watchlists, price alerts, and paper trading.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
